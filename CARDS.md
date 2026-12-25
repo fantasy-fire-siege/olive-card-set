@@ -12,7 +12,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Censer-Bearer](print/olive/0ea3cca6-55c1-4a5b-a327-cdc4b7923ec1.webp) | The Empire | Creature — Human | 2 | 1/3 | uncommon |
 | [Citizen Phalanx](print/olive/518be761-c222-442e-9e25-d34361ef995a.webp) | The Empire | Creature — Soldier | 2 | 1/1 | common |
 | [Gate Watchman](print/olive/6589a2fc-9213-4b01-a5fd-92461d92baa0.webp) | The Empire | Creature — Human | 2 | 1/3 | common |
-| [Owl of the High City](print/olive/c77e7b11-c1eb-467a-9021-fe6a4304757f.webp) | The Empire | Creature — Owl Bird | 2 | 1/1 | uncommon |
+| [Owl of the High City](print/olive/c77e7b11-c1eb-467a-9021-fe6a4304757f.webp) | The Empire | Creature — Owl Bird | 2 | 1/1 | rare |
 | [Runner of the Long Road](print/olive/dac73849-4830-4d96-ab80-99ecd03a24e3.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
 | [Silver-Shield Captain](print/olive/20af0291-ed22-4282-9a03-08c9cfe359a0.webp) | The Empire | Creature — Soldier | 3 | 2/2 | uncommon |
 | [The Bronze Titan](print/olive/e8d72791-e87f-481d-af15-adc913a125e6.webp) | The Empire | Creature — Giant | 6 | 5/5 | rare |
