@@ -27,11 +27,11 @@
     "subTypes": [
       "God"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Ranged, bodyguard.\nArrival: Your host gets +1/+1 today.",
     "flavorText": "She has read the battle already. She is here to see it done properly.",
     "artist": "",
@@ -124,10 +124,10 @@
     "subTypes": [
       "God"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
+    "attack": "3",
     "defense": "3",
     "ruleText": "Overrun.\nBreach: Deal 2 damage to the enemy castle.",
     "flavorText": "No side ever asked him to come. Every side has prayed for him.",
@@ -263,11 +263,11 @@
     "subTypes": [
       "Satyr"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
     "attack": "1",
-    "defense": "2",
+    "defense": "1",
     "ruleText": "Arrival: Put a 1/1 Satyr token onto your board.",
     "flavorText": "He never comes alone, and he never brings the wine.",
     "artist": "",
@@ -319,10 +319,10 @@
     "subTypes": [
       "God"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
+    "attack": "3",
     "defense": "3",
     "ruleText": "Infiltrate.\nArrival: Deal 2 damage to the enemy castle.",
     "flavorText": "First the sea draws back. Run then, not later.",
@@ -360,10 +360,10 @@
     "subTypes": [
       "Seafolk"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Arrival: Your opponent's spells cost 1 more today.",
     "flavorText": "Nobody forgets the song. They forget everything else.",
@@ -416,11 +416,11 @@
     "subTypes": [
       "God"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Sanctuary.\nOnce: Return target fallen creature to the board.",
     "flavorText": "He is a fair host. Nobody has ever been asked to leave.",
     "artist": "",
@@ -436,10 +436,10 @@
     "subTypes": [
       "Hound"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Bodyguard, deadly.",
     "flavorText": "One head sleeps. They take turns.",
@@ -646,11 +646,11 @@
     "subTypes": [
       "Soldier"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Your Soldiers get +1/+1 today.",
     "flavorText": "He polishes it himself, so they can see where he stands.",
     "artist": "",
@@ -760,10 +760,10 @@
     "subTypes": [
       "Minotaur"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "5",
+    "attack": "3",
     "defense": "3",
     "ruleText": "Overrun.",
     "flavorText": "It never learnt the way out. It stopped needing one.",
@@ -854,10 +854,10 @@
     "subTypes": [
       "Centaur"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Infiltrate, ranged.",
     "flavorText": "By the time you hear hooves, it has counted you.",
@@ -874,10 +874,10 @@
     "subTypes": [
       "Boar"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "2",
     "ruleText": "Overrun.",
     "flavorText": "Nine hunters went in. They are a story now.",
@@ -989,10 +989,10 @@
     "subTypes": [
       "Monster"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Ranged, infiltrate.",
     "flavorText": "Six heads, six sailors. It is always fair.",
@@ -1083,10 +1083,10 @@
     "subTypes": [
       "Shade"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "1",
     "ruleText": "Fallen: Put a 1/1 Shade token onto your board.",
     "flavorText": "Nearly at the top. Nearly.",
@@ -1103,10 +1103,10 @@
     "subTypes": [
       "Gorgon"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Ranged, deadly.",
     "flavorText": "There were three. Ask the statues about the other two.",
@@ -1270,10 +1270,10 @@
       "Human",
       "Alchemist"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Indestructible.\nBreach: Put a +1/+1 counter on me.",
     "flavorText": "He fell off the edge of the world once. He came back taller.",
@@ -1368,11 +1368,11 @@
     "subTypes": [
       "Bear"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Wounded: Put a +1/+1 counter on me.",
     "flavorText": "Every hunter left something in it. It kept all of it.",
     "artist": "",
@@ -1839,10 +1839,10 @@
       "Seafolk",
       "Mariner"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "2",
     "ruleText": "",
     "flavorText": "He bails, he rows, he climbs. The ram is somebody else's glory.",
@@ -2143,11 +2143,11 @@
     "subTypes": [
       "Elephant"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "4",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Overrun, charge.",
     "flavorText": "It will not walk alone. Nothing that size walks alone.",
     "artist": "",
@@ -2181,11 +2181,11 @@
     "subTypes": [
       "Giant"
     ],
-    "cost": 7,
+    "cost": 6,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "6",
-    "defense": "6",
+    "attack": "4",
+    "defense": "4",
     "ruleText": "Overrun.\nBreach: The enemy castle's bonus is disabled for good.",
     "flavorText": "Walls have rules. It was made to break rules.",
     "artist": "",
@@ -2201,11 +2201,11 @@
     "subTypes": [
       "Dragon"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "5",
-    "defense": "5",
+    "attack": "3",
+    "defense": "4",
     "ruleText": "Flying.\nBreach: Deal 3 damage to the enemy castle.",
     "flavorText": "The pass is named for what it did to the last army that tried it.",
     "artist": "",
@@ -2239,11 +2239,11 @@
     "subTypes": [
       "Treefolk"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "5",
-    "defense": "6",
+    "attack": "3",
+    "defense": "4",
     "ruleText": "Overrun.\nWounded: Put a +1/+1 counter on me.",
     "flavorText": "It has stood through every axe that ever touched it. Each one taught it something.",
     "artist": "",
@@ -2296,11 +2296,11 @@
       "Sea",
       "Monster"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "5",
-    "defense": "5",
+    "attack": "3",
+    "defense": "4",
     "ruleText": "Focussed strike.\nBreach: The enemy castle's bonus is disabled today.",
     "flavorText": "The harbour chain was a formality. The lighthouse, too.",
     "artist": "",
@@ -2334,10 +2334,10 @@
     "subTypes": [
       "Shade"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Breach: The enemy castle's bonus is disabled today.",
     "flavorText": "A city's luck is only as old as its dead. It carries all of them.",
