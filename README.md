@@ -11,8 +11,8 @@ plain copying — docs/SET-REPOS.md).
 
 | | |
 | --- | --- |
-| <a href="docs/olive.pdf"><img src="docs/pages/olive-1.jpg" alt="Olive: the cover — all 130 cards, print-ready" width="420"></a> | **[The PDF](docs/olive.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
-| <img src="docs/pages/olive-2.jpg" width="255"> <img src="docs/pages/olive-3.jpg" width="255"> <img src="docs/pages/olive-4.jpg" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
+| <a href="docs/olive.pdf"><img src="docs/pages/olive-1.jpg?v=2" alt="Olive: the cover — all 130 cards, print-ready" width="420"></a> | **[The PDF](docs/olive.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
+| <img src="docs/pages/olive-2.jpg?v=2" width="255"> <img src="docs/pages/olive-3.jpg?v=2" width="255"> <img src="docs/pages/olive-4.jpg?v=2" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
 
 ## Make a card
 
