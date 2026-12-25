@@ -5,7 +5,7 @@ Olive — ancient Greece, a set that stands alone: two cities and a god per fact
 Every card is data (`cards.json`), artwork (`art/<guid>.webp`) and a
 printed face (`print/`) — one folder, self-contained: the game plays it
 by being handed the folder (`pnpm vendor:sets` in the game checkout, or
-plain copying — docs/feat/set-repos.md).
+plain copying — docs/SET-REPOS.md).
 
 ## Make a card
 
