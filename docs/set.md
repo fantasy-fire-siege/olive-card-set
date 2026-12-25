@@ -242,3 +242,13 @@ the 5/5 class retired for a 4/4 tops. The bodies trim to their new
 slot; the daily engines (a `Use:`), the monsters' 3-slot ("none is a
 2-cost line", card-script.md) and the fast mana hold as they are. The
 faces re-print; PRINT_EDITION rides.
+
+**The +0/+X rework** (the game's card-design.md pass, with wave
+seven of Laurel): the lasting pure-toughness equipments were priced
+right and did nothing — they take a point of attack now. The Olive
+Wreath (+1/+1, and it keeps its ranged), the Salvaged Anchor (+1/+2).
+The faces re-print; PRINT_EDITION rides.
+
+**The draw prices rare** (card-design.md 7.5, the grandfather clause
+gone): the Owl of the High City joins the rule — anything that draws
+cards is a rare.
