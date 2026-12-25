@@ -235,3 +235,10 @@ And those of Power Creep's three for the defender, Wasp Sting and Thunderbolt
 The prompts written for the eight before them:
 `card-assets/new/olive-set/prompts_missing.md`.
 
+
+**The curve rework — the creatures move down a mana** (the game's
+card-design.md rule 1.8): more 1-2 drops, the 4-slot the exception,
+the 5/5 class retired for a 4/4 tops. The bodies trim to their new
+slot; the daily engines (a `Use:`), the monsters' 3-slot ("none is a
+2-cost line", card-script.md) and the fast mana hold as they are. The
+faces re-print; PRINT_EDITION rides.
