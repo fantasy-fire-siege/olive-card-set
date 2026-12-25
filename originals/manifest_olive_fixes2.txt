@@ -1,0 +1,13 @@
+Olive set - element fixes round 2, 3 updated artworks
+All 800x600 WEBP in card-assets/new/
+
+f042cd9e-699e-4ac8-a271-d72cb9cc2a48.webp  Satyr Reveller
+  - full reroll: tanned human torsos, brown goat legs, bearded satyr faces with small horns
+  - plain terracotta kylix cups instead of the awkward chalice / modern glasses
+  - sheep removed, stray painted signature removed
+19ddf705-4139-45da-bb03-26aeac25e629.webp  Trireme Rower
+  - full reroll: blue sea-folk crew rowing in rhythm, oars through the gunwale into the water,
+    handle-end grip, strained natural stroke, no tunnel, no tan humans
+871c8d46-d414-45c1-bf12-37ff8e1c5775.webp  Coin for the Ferryman
+  - oar and rowing motion removed; the boat rests perfectly still on the misty river,
+    coin held calmly in his hand (per feedback)

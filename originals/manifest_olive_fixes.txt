@@ -1,0 +1,25 @@
+Olive set - element fixes (round 1-3), 9 updated artworks
+All 800x600 WEBP in card-assets/new/
+
+cd0497ef-00a0-4bbe-9c30-7b03718954f2.webp  The Grey-Eyed Strategist
+  - helmet now properly worn: dome on the skull, cheek guards, front-to-back crest, no hair under the brim
+c76f79ea-5471-4a15-b89b-fee907fe8867.webp  The Earth-Shaker
+  - left arm relaxed and bent, hand on the rock, normal fingers; stance planted
+f6419215-2925-4fa5-acb9-f3c4c9e859bb.webp  Spartan Recruit
+  - both hands now thrust the training spear forward level; no sword, no over-shoulder carry
+f042cd9e-699e-4ac8-a271-d72cb9cc2a48.webp  Satyr Reveller
+  - proper satyr faces (human, bearded, small horns) instead of goat muzzles; spilled wine reduced to drips and a small puddle
+eefd8b82-ed20-450b-9bb1-3feffa7de4b6.webp  The Piper of the High Pastures
+  - giant pipes replaced with a hand-sized reed pan flute (no accordion)
+65a88d6f-b218-4974-8664-b5c779a1609a.webp  The Windless Harbour
+  - sails hang limp and slack, sea mirror-flat (becalmed)
+0187d1dd-023b-4130-88c1-3eab004f8de4.webp  Ostracism
+  - heap of round disks replaced with irregular broken pottery shards with scratched names
+871c8d46-d414-45c1-bf12-37ff8e1c5775.webp  Coin for the Ferryman
+  - floating skeletal forearm and bone hand removed; both arms fully fleshed, one coin held out
+
+Reviewed and left as-is (checked, natural):
+Long Walls, Owl of the High City, Citizen Phalanx, City Without Walls, Bronze-Clad Fury,
+Shieldwall Veteran, Hold the Pass, Olive Grove, Grove Goat, New Wine, Trireme Rower,
+Siren of the Reef, Narrow Strait, Bronze Threshold, Unseen King, Three-Headed Hound,
+Restless Shade, Olive Wreath, Winged Sandals, Amphora of Oil, Jar of Troubles, Hollow Horse

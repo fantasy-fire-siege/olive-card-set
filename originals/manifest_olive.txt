@@ -1,0 +1,48 @@
+Olive set (Greek themed) - 30 artworks, complete
+Generated 2026-12-15/16, 800x600 WEBP, in card-assets/new/
+
+Empire (Athens)
+7db3a8f8-ee3e-4c09-8300-982df5cab916.webp  The Long Walls
+cd0497ef-00a0-4bbe-9c30-7b03718954f2.webp  The Grey-Eyed Strategist
+c77e7b11-c1eb-467a-9021-fe6a4304757f.webp  Owl of the High City
+518be761-c222-442e-9e25-d34361ef995a.webp  Citizen Phalanx
+0187d1dd-023b-4130-88c1-3eab004f8de4.webp  Ostracism
+
+Red Banner (Sparta)
+9c1fa8d1-28fc-4abd-b606-173741799202.webp  City Without Walls
+95a0573a-de30-4a3a-a9ed-695f6d8c2966.webp  The Bronze-Clad Fury
+f6419215-2925-4fa5-acb9-f3c4c9e859bb.webp  Spartan Recruit
+2e8aa412-b573-44ae-8238-9a8e06e5b763.webp  Shieldwall Veteran
+70e4f48e-2fa3-4c48-8c6c-852e7fdd6bb9.webp  Hold the Pass
+
+Gaian (hill country)
+6d911926-2fb1-42ba-a525-d234b1147abb.webp  The Olive Grove
+eefd8b82-ed20-450b-9bb1-3feffa7de4b6.webp  The Piper of the High Pastures
+c7a12c59-3bfb-49e4-9c58-8ad8c1baf4cb.webp  Grove Goat
+f042cd9e-699e-4ac8-a271-d72cb9cc2a48.webp  Satyr Reveller
+9539a1ce-2fa2-45c0-8fa5-d4714ba6dd12.webp  New Wine
+
+House of Nobles (seafolk)
+65a88d6f-b218-4974-8664-b5c779a1609a.webp  The Windless Harbour
+c76f79ea-5471-4a15-b89b-fee907fe8867.webp  The Earth-Shaker
+19ddf705-4139-45da-bb03-26aeac25e629.webp  Trireme Rower
+0e1fa327-2c73-4d3c-8c27-a9a4745eb991.webp  Siren of the Reef
+32458756-44f5-46c8-8055-ff5981459e83.webp  The Narrow Strait
+
+Dark Legion (Tartarus)
+95f57eb0-7867-466a-bfcb-871f9a071de4.webp  The Bronze Threshold
+1b189216-c26c-4efd-9a34-74b585f52310.webp  The Unseen King
+b1ba4465-5d1b-4f28-a6cd-a9773673ff75.webp  Three-Headed Hound
+e1f13639-b0b9-47dd-aeb0-38b345f2582e.webp  Restless Shade
+871c8d46-d414-45c1-bf12-37ff8e1c5775.webp  Coin for the Ferryman
+
+Relics (Neutral)
+56624e7d-3020-4a12-8c8b-8e32a26082a1.webp  Olive Wreath
+8f77b619-4b51-45c5-8de5-145114f8c6e4.webp  Winged Sandals
+aa7c41b1-2eda-48e0-966e-f72264753669.webp  Amphora of Oil
+b76249ed-f2b2-4806-a75d-5d31eb037f41.webp  Jar of Troubles
+e6dc9e5b-ec17-4239-bcea-f64231cb703a.webp  The Hollow Horse
+
+Style: hand-painted oils, Theros-leaning Mediterranean palette (marble white,
+olive green, bronze, terracotta); Dark Legion uses a dark ashen underworld
+palette (charcoal, cold grey, tarnished bronze, ember orange).

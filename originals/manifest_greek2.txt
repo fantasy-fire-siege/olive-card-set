@@ -1,0 +1,67 @@
+Greek wave 2 - 30 new artworks + 2 redo pictures
+All 800x600 WEBP in card-assets/new/
+
+EMPIRE
+00d4772d-7844-4217-8948-8f384178ed1d.webp  The Festival City
+  (modern flags removed twice: hanging ones + pole-top pennants, now plain crimson)
+afaca546-adbb-44b8-ad0b-3b7f4d88a748.webp  Barefoot Philosopher
+dac73849-4830-4d96-ab80-99ecd03a24e3.webp  Runner of the Long Road
+20af0291-ed22-4282-9a03-08c9cfe359a0.webp  Silver-Shield Captain
+  (edit: mirror-bright silver shield raised aloft, banner removed)
+16aa9299-d264-4690-b122-3edb519eaec3.webp  Trust the Wooden Wall
+2da9e6ed-ab8e-455d-be0d-11bd91eaae93.webp  Burning Mirrors
+  (reroll: huge bronze dish mirrors on sea wall, ancient ships; edit: sun beam + smoking shield target)
+
+RED BANNER
+529c1c0e-8845-4695-972f-39c2b60021b3.webp  The Iron Barracks
+e00a4c8d-b1df-4afc-85a2-55491d54c74d.webp  Hill Slinger
+e251944a-0613-4d0e-b422-9e59ee42e9b1.webp  Mother of Soldiers
+414589b1-becb-46d9-b5be-b6454b592efd.webp  Bull of the Labyrinth
+aa2a49c2-f845-4d9e-a815-806b2402dd9f.webp  War Hymn
+  (edit: brass trumpet replaced with wooden double flute / aulos)
+e408d73e-f557-40de-9286-14df6b406bc2.webp  Burning Pitch
+
+GAIAN
+ac479e48-4922-4a0d-a8c0-1d7391734600.webp  The Valley of Echoes
+d2915745-65f1-4984-addb-f9ee90bb46af.webp  Goatherd
+  (edit: woolly sheep flock replaced with horned bearded goats)
+d0fcb065-b13e-4fd4-946b-58c17470e8f7.webp  Centaur Outrider
+  CAVEAT: generator renders horse-archer, not a true centaur, on every attempt
+  (7 rerolls + 2 fusion edits tried). Current file = best horse-archer aiming
+  back over his shoulder. Swap in external art if you have it.
+5b2c8658-0212-4327-92d9-b1ee7062a1a3.webp  Boar of the Black Valley
+33137b67-a004-4878-b4c8-88a5cc072948.webp  Turned to Laurel
+  (reroll + edit: bark legs, roots, laurel leaves bursting from arm)
+8372fdbb-a306-44e8-a50b-f0531b075c99.webp  Stampede (goats only, broken fence/gate)
+
+HOUSE OF NOBLES
+9e4afe2f-76ca-4a39-9543-6045c7373ef1.webp  The Whirlpool Gate
+  (reroll for two islands + edit: huge whirlpool added in the channel)
+06414fee-c3a6-4c97-805e-2ce76e327c61.webp  Pearl Diver
+  (edit: rounded card frame and beige margin removed, full-bleed underwater)
+5108b5c2-b67f-44e2-a6ab-f3c399994459.webp  Dolphin Rider
+cef8c430-26b3-475a-ba9f-4394ec62e033.webp  Six-Necked Horror
+  (reroll + edit: six necks/heads clearly visible)
+a2c2d120-0fc0-4ea8-b6fd-e6018528bbf3.webp  Wax in the Ears
+  (edit: captain bound with ropes to the mast)
+8adc2f98-78c0-4314-abd5-4c945020e5e0.webp  Drag to the Deep
+  (reroll + edit: single dark-water tentacle, no octopus)
+
+DARK LEGION (dark ashen palette)
+19e727a7-d945-41a7-a5de-81a129c47553.webp  The River of Forgetting
+e5e65dcc-d966-4eb5-bfec-8f199f80f347.webp  Storm Harpy
+  (reroll: woman-faced harpy, feathered body, wings, talons)
+0e16456a-4fa5-4610-ac86-effd07c8f28f.webp  Boulder-Roller
+82a3cc7d-fa34-4945-92c2-1a2465fec9c7.webp  Snake-Haired Sister
+430a5ae7-d8a9-45d4-98d8-bc6ae3b8c38f.webp  Stone Gaze
+  (reroll + 2 edits: warrior petrifying from feet up, cracked stone shins,
+   two green serpent eyes glowing behind him)
+8faac11d-dd80-4488-8963-ac03b22c85d0.webp  Cup of Forgetting
+  (2 edits: plain black clay cup, sword slipping from loosened grip)
+
+REDO PICTURES (wave 1, as requested)
+9c1fa8d1-28fc-4abd-b606-173741799202.webp  City Without Walls
+  (reroll: open town, no wall/fence anywhere, red-cloaked ranks standing at its edge)
+f6419215-2925-4fa5-acb9-f3c4c9e859bb.webp  Spartan Recruit
+  (reroll + edit: lean soldier ~20, alone in drill yard, two-hand forward
+   thrust at a straw target, no instructor)
