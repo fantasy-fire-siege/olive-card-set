@@ -131,13 +131,13 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Pride Before the Pit](print/olive/2ae0acb8-058a-42fa-a4a8-c4e602d03195.webp) | Dark Legion | Spell | 2 | — | common |
 | [Stone Gaze](print/olive/430a5ae7-d8a9-45d4-98d8-bc6ae3b8c38f.webp) | Dark Legion | Spell | 4 | — | common |
 | [Stygian Withering](print/olive/c9c4dda1-9e1d-462c-a1b7-08017acffb3c.webp) | Dark Legion | Spell | 3 | — | common |
+| [The Fates’ Loom](print/olive/3d247681-9b1e-4c24-8fda-6d1a2b3c5e11.webp) | Dark Legion | Spell — Legendary Effect | 5 | — | rare |
 | [The Petrifying Mirror](print/olive/1b025469-7f9c-4a02-8db8-4b9e0f1a3c09.webp) | Dark Legion | Spell — Legendary Effect | 4 | — | rare |
 | [The Quiet Libation](print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.webp) | Dark Legion | Spell | 2 | — | uncommon |
 | [Cup of Forgetting](print/olive/8faac11d-dd80-4488-8963-ac03b22c85d0.webp) | Dark Legion | Event | 3 | — | common |
 | [Endless Thirst](print/olive/7a383c06-ae09-42e7-8ae5-a994ed3fff69.webp) | Dark Legion | Enchantment | 3 | — | common |
 | [Grave Garland](print/olive/d9679c1c-f26d-42fb-b149-10191553b728.webp) | Dark Legion | Enchantment | 2 | — | common |
 | [The Long Withering](print/olive/2828fad8-5464-4464-a3b4-f8f3994a4890.webp) | Dark Legion | Enchantment | 4 | — | uncommon |
-| [The Fates’ Loom](print/olive/3d247681-9b1e-4c24-8fda-6d1a2b3c5e11.webp) | Neutral | Spell — Legendary Effect | 5 | — | rare |
 | [Ahren's Lamp](print/olive/4885eff7-3fd0-497b-b2be-5eceba60c4d2.webp) | Neutral | Relic | 2 | — | rare |
 | [Amphora of Oil](print/olive/aa7c41b1-2eda-48e0-966e-f72264753669.webp) | Neutral | Relic | 2 | — | uncommon |
 | [Jar of Troubles](print/olive/b76249ed-f2b2-4806-a75d-5d31eb037f41.webp) | Neutral | Relic | 3 | — | uncommon |

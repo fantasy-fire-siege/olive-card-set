@@ -259,12 +259,12 @@ the castle each dusk it gets through). The effects: Ichor of the Gods
 (Empire, 4 — two +1/+1 counters, permanent), The Petrifying Mirror (Dark
 Legion, 4 — a Legendary trap: `Neutralise a creature with cost 4 or
 less.`, it STAYS IN PLAY, armed and seen — the frescoes are what it
-caught), and The Fates' Loom (Neutral, 5 — a whole-cast trap,
+caught), and The Fates' Loom (Dark Legion, 5 — a whole-cast trap,
 `Neutralise a card with cost 4 or less.`, and the mock tribe cost cut:
 `Your Giants cost 2 less.`, a Legendary Effect that waits all week).
 The faction
 counts move to Empire 25, Red Banner 26, Gaian 31, House of Nobles 24,
-Dark Legion 25, Neutral 10 — 141 cards. Artwork:
+Dark Legion 26, Neutral 9 — 141 cards. Artwork:
 `originals/manifest_wave16.md` (delivered as `card-assets/new/b16_*.webp`).
 
 **The +0/+X rework** (the game's card-design.md pass, with wave

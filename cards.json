@@ -2677,7 +2677,7 @@
   {
     "guid": "3d247681-9b1e-4c24-8fda-6d1a2b3c5e11",
     "name": "The Fates\u2019 Loom",
-    "faction": "none",
+    "faction": "darkLegion",
     "type": "Spell",
     "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
