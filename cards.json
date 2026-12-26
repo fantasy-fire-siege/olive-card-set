@@ -1003,16 +1003,18 @@
     "guid": "a2c2d120-0fc0-4ea8-b6fd-e6018528bbf3",
     "name": "Wax in the Ears",
     "faction": "houseOfNobles",
-    "type": "Event",
-    "typeLine": "Event",
-    "subType": "Event",
-    "subTypes": [],
+    "type": "Spell",
+    "typeLine": "Spell — Legendary Effect",
+    "subType": "Legendary Effect",
+    "subTypes": [
+      "Legendary Effect"
+    ],
     "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Neutralise the next spell your opponent casts.",
+    "ruleText": "Neutralise 2 noncreature.",
     "flavorText": "The crew saw her sing. They rowed on.",
     "artist": "",
     "artworkLicensor": ""
