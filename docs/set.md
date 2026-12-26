@@ -243,6 +243,27 @@ slot; the daily engines (a `Use:`), the monsters' 3-slot ("none is a
 2-cost line", card-script.md) and the fast mana hold as they are. The
 faces re-print; PRINT_EDITION rides.
 
+**Wave sixteen — the heroes and their beasts (`b16`)** — eleven new
+cards, all rare, the set's leaders' wave (laurel's wave ten is the
+precedent): a hero and a beast for every faction, plus three effects.
+The First Hero (Empire, 7 — focussed strike and two 2/2 Soldiers, the
+set's first Soldier token maker), The Charioteer (Red Banner, 6 —
+overrun and two to the enemy castle as it lands), The Oracle of the
+Olives (House of Nobles, 5 — a `Use:` that draws, every day), The
+Huntress of the Grove (Gaian, 6 — ranged, and deadly once wounded). The
+beasts: The Gigante of the Pass (Dark Legion, 7 — 6/5, the biggest body
+in the set), The Drakon of the Fleece (House of Nobles, 7 —
+indestructible), The Hydra of the Fen (Gaian, 6 — it grows with every
+wound), The Chimera of the Crags (Red Banner, 5 — overrun, and two to
+the castle each dusk it gets through). The effects: Ichor of the Gods
+(Empire, 4 — a permanent +2/+2 counter), The Petrifying Mirror (Dark
+Legion, 5 — cannot attack AND −2/−2, for as long as it stays), and The
+Fates' Loom (Neutral, 4 — the set's first whole-cast trap:
+`Neutralise 3.`, a Legendary Effect that waits all week). The faction
+counts move to Empire 25, Red Banner 26, Gaian 31, House of Nobles 24,
+Dark Legion 25, Neutral 10 — 141 cards. Artwork:
+`originals/manifest_wave16.md` (delivered as `card-assets/new/b16_*.webp`).
+
 **The +0/+X rework** (the game's card-design.md pass, with wave
 seven of Laurel): the lasting pure-toughness equipments were priced
 right and did nothing — they take a point of attack now. The Olive
