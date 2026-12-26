@@ -1014,7 +1014,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Neutralise 2 noncreature.",
+    "ruleText": "Neutralise a noncreature with cost 2 or less.",
     "flavorText": "The crew saw her sing. They rowed on.",
     "artist": "",
     "artworkLicensor": ""
@@ -2687,7 +2687,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Neutralise 4.\nYour Giants cost 2 less.",
+    "ruleText": "Neutralise a card with cost 4 or less.\nYour Giants cost 2 less.",
     "flavorText": "The thread is cut on the loom, long before the scissors are forged.",
     "artist": "",
     "artworkLicensor": ""
