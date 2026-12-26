@@ -1004,11 +1004,9 @@
     "name": "Wax in the Ears",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
-    "subType": "Legendary Effect",
-    "subTypes": [
-      "Legendary Effect"
-    ],
+    "typeLine": "Spell",
+    "subType": "Magic",
+    "subTypes": [],
     "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
@@ -2641,11 +2639,9 @@
     "name": "The Petrifying Mirror",
     "faction": "darkLegion",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
-    "subType": "Legendary Effect",
-    "subTypes": [
-      "Legendary Effect"
-    ],
+    "typeLine": "Spell",
+    "subType": "Magic",
+    "subTypes": [],
     "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
@@ -2679,11 +2675,9 @@
     "name": "The Fates\u2019 Loom",
     "faction": "darkLegion",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
-    "subType": "Legendary Effect",
-    "subTypes": [
-      "Legendary Effect"
-    ],
+    "typeLine": "Spell",
+    "subType": "Magic",
+    "subTypes": [],
     "cost": 5,
     "rarity": "rare",
     "loyalty": 1,

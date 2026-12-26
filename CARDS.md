@@ -106,7 +106,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Numb of the Deep](print/olive/bb33cc6b-a684-4a57-83c9-5e4d7fae1a42.webp) | House of Nobles | Spell | 3 | — | common |
 | [Pulled by the Current](print/olive/a09f2bcb-2757-44bb-9ab6-9c1c8edbd8b5.webp) | House of Nobles | Spell | 2 | — | uncommon |
 | [Salvage of the Strait](print/olive/739d65e2-01c3-4c4d-9127-12fa89c2fb51.webp) | House of Nobles | Spell | 2 | — | common |
-| [Wax in the Ears](print/olive/a2c2d120-0fc0-4ea8-b6fd-e6018528bbf3.webp) | House of Nobles | Spell — Legendary Effect | 2 | — | uncommon |
+| [Wax in the Ears](print/olive/a2c2d120-0fc0-4ea8-b6fd-e6018528bbf3.webp) | House of Nobles | Spell | 2 | — | uncommon |
 | [Salt the Roots](print/olive/150eaea1-6cf5-4a05-acae-caa8ab2b6f46.webp) | House of Nobles | Event | 3 | — | common |
 | [The Narrow Strait](print/olive/32458756-44f5-46c8-8055-ff5981459e83.webp) | House of Nobles | Event | 3 | — | common |
 | [Song in the Blood](print/olive/169e0f51-eb3c-42e6-a41d-bb276a19209c.webp) | House of Nobles | Enchantment | 3 | — | common |
@@ -131,8 +131,8 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Pride Before the Pit](print/olive/2ae0acb8-058a-42fa-a4a8-c4e602d03195.webp) | Dark Legion | Spell | 2 | — | common |
 | [Stone Gaze](print/olive/430a5ae7-d8a9-45d4-98d8-bc6ae3b8c38f.webp) | Dark Legion | Spell | 4 | — | common |
 | [Stygian Withering](print/olive/c9c4dda1-9e1d-462c-a1b7-08017acffb3c.webp) | Dark Legion | Spell | 3 | — | common |
-| [The Fates’ Loom](print/olive/3d247681-9b1e-4c24-8fda-6d1a2b3c5e11.webp) | Dark Legion | Spell — Legendary Effect | 5 | — | rare |
-| [The Petrifying Mirror](print/olive/1b025469-7f9c-4a02-8db8-4b9e0f1a3c09.webp) | Dark Legion | Spell — Legendary Effect | 4 | — | rare |
+| [The Fates’ Loom](print/olive/3d247681-9b1e-4c24-8fda-6d1a2b3c5e11.webp) | Dark Legion | Spell | 5 | — | rare |
+| [The Petrifying Mirror](print/olive/1b025469-7f9c-4a02-8db8-4b9e0f1a3c09.webp) | Dark Legion | Spell | 4 | — | rare |
 | [The Quiet Libation](print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.webp) | Dark Legion | Spell | 2 | — | uncommon |
 | [Cup of Forgetting](print/olive/8faac11d-dd80-4488-8963-ac03b22c85d0.webp) | Dark Legion | Event | 3 | — | common |
 | [Endless Thirst](print/olive/7a383c06-ae09-42e7-8ae5-a994ed3fff69.webp) | Dark Legion | Enchantment | 3 | — | common |
