@@ -2687,5 +2687,109 @@
     "flavorText": "The thread is cut on the loom, long before the scissors are forged.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "1e8f480f-dce6-47ef-8ccb-6319885cd70e",
+    "name": "The Bronze-Clad Fury",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 God",
+    "subType": "God",
+    "subTypes": [
+      "God"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Overrun.\nBreach: Deal 2 damage to the enemy castle.",
+    "flavorText": "No side ever asked him to come. Every side has prayed for him.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "95a0573a-de30-4a3a-a9ed-695f6d8c2966",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "2fcf3dd1-d9d7-451e-8951-f2542061dc96",
+    "name": "The Grey-Eyed Strategist",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 God",
+    "subType": "God",
+    "subTypes": [
+      "God"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Ranged, bodyguard.\nArrival: Your host gets +1/+1 today.",
+    "flavorText": "She has read the battle already. She is here to see it done properly.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "cd0497ef-00a0-4bbe-9c30-7b03718954f2",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "b002660a-7fb4-4493-9d78-a0c2c5e8f29c",
+    "name": "The Unseen King",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 God",
+    "subType": "God",
+    "subTypes": [
+      "God"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Sanctuary.\nOnce: Return target fallen creature to the board.",
+    "flavorText": "He is a fair host. Nobody has ever been asked to leave.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "1b189216-c26c-4efd-9a34-74b585f52310",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "8d0626e3-7054-4f90-be9d-ca49f33684b9",
+    "name": "The Earth-Shaker",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 God",
+    "subType": "God",
+    "subTypes": [
+      "God"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Infiltrate.\nArrival: Deal 2 damage to the enemy castle.",
+    "flavorText": "First the sea draws back. Run then, not later.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "c76f79ea-5471-4a15-b89b-fee907fe8867",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
   }
 ]

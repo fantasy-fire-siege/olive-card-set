@@ -1,6 +1,6 @@
 # Every card of Olive
 
-141 cards, in faction and type order. The name links the card's printed
+145 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -18,6 +18,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Bronze Titan](print/olive/e8d72791-e87f-481d-af15-adc913a125e6.webp) | The Empire | Creature — Giant | 6 | 5/5 | rare |
 | [The First Hero](print/olive/3f2a7c81-9d14-4e2a-8b30-6f1c2d4e5a01.webp) | The Empire | Creature — Soldier | 7 | 6/6 | rare |
 | [The Grey-Eyed Strategist](print/olive/cd0497ef-00a0-4bbe-9c30-7b03718954f2.webp) | The Empire | Creature — God | 4 | 3/3 | rare |
+| [The Grey-Eyed Strategist](print/olive/2fcf3dd1-d9d7-451e-8951-f2542061dc96.webp) | The Empire | Creature — God | 4 | 3/3 | rare |
 | [Torch Courier](print/olive/6e0ad3b8-a3a2-43f9-8ced-79472a0ef8a4.webp) | The Empire | Creature — Human | 2 | 1/1 | common |
 | [War Elephant](print/olive/5b910962-0eb3-496b-8ace-10e72b7c409a.webp) | The Empire | Creature — Elephant | 4 | 3/3 | uncommon |
 | [Ichor of the Gods](print/olive/2c136570-8a0d-4b13-9ec9-5c0f1a2b4d10.webp) | The Empire | Spell | 4 | — | rare |
@@ -41,6 +42,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Shieldwall Veteran](print/olive/2e8aa412-b573-44ae-8238-9a8e06e5b763.webp) | Red Banner | Creature — Spartan Soldier | 3 | 2/2 | uncommon |
 | [Spartan Recruit](print/olive/f6419215-2925-4fa5-acb9-f3c4c9e859bb.webp) | Red Banner | Creature — Spartan Soldier | 1 | 1/1 | common |
 | [The Bronze-Clad Fury](print/olive/95a0573a-de30-4a3a-a9ed-695f6d8c2966.webp) | Red Banner | Creature — God | 4 | 3/3 | rare |
+| [The Bronze-Clad Fury](print/olive/1e8f480f-dce6-47ef-8ccb-6319885cd70e.webp) | Red Banner | Creature — God | 4 | 3/3 | rare |
 | [The Charioteer](print/olive/5b4c9e03-1f36-4a4c-8d52-8b3e4f6a7c03.webp) | Red Banner | Creature — Soldier | 6 | 5/5 | rare |
 | [The Chimera of the Crags](print/olive/9f803247-5d7a-4e80-8b96-2f7c8d9e1a07.webp) | Red Banner | Creature — Beast | 5 | 5/4 | rare |
 | [The Fire-Drake of the Pass](print/olive/1bfa8ad8-f177-4251-b351-e01fa06a89f4.webp) | Red Banner | Creature — Dragon | 5 | 3/4 | rare |
@@ -99,6 +101,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Six-Necked Horror](print/olive/cef8c430-26b3-475a-ba9f-4394ec62e033.webp) | House of Nobles | Creature — Monster | 4 | 2/3 | rare |
 | [The Drakon of the Fleece](print/olive/7d6e1025-3b58-4c6e-8f74-0d5a6b7c9e05.webp) | House of Nobles | Creature — Drake | 7 | 6/6 | rare |
 | [The Earth-Shaker](print/olive/c76f79ea-5471-4a15-b89b-fee907fe8867.webp) | House of Nobles | Creature — God | 4 | 3/3 | rare |
+| [The Earth-Shaker](print/olive/8d0626e3-7054-4f90-be9d-ca49f33684b9.webp) | House of Nobles | Creature — God | 4 | 3/3 | rare |
 | [The Oracle of the Olives](print/olive/6c5d0f14-2a47-4b5d-9e63-9c4f5a6b8d04.webp) | House of Nobles | Creature | 5 | 3/5 | rare |
 | [The Strait Leviathan](print/olive/d5c1e6a6-529b-4536-bce4-679ed39a14d2.webp) | House of Nobles | Creature — Sea Monster | 5 | 3/4 | rare |
 | [Trireme Rower](print/olive/19ddf705-4139-45da-bb03-26aeac25e629.webp) | House of Nobles | Creature — Seafolk Mariner | 2 | 0/1 | common |
@@ -124,6 +127,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Gigante of the Pass](print/olive/0a914358-6e8b-4f91-9ca7-3a8d9e0f2b08.webp) | Dark Legion | Creature — Giant | 7 | 7/6 | rare |
 | [The Grave Colossus](print/olive/45e4ebc1-fb9f-4ad9-aa1f-7c7b23a33f49.webp) | Dark Legion | Creature — Shade | 3 | 2/3 | uncommon |
 | [The Unseen King](print/olive/1b189216-c26c-4efd-9a34-74b585f52310.webp) | Dark Legion | Creature — God | 4 | 3/3 | rare |
+| [The Unseen King](print/olive/b002660a-7fb4-4493-9d78-a0c2c5e8f29c.webp) | Dark Legion | Creature — God | 4 | 3/3 | rare |
 | [Three-Headed Hound](print/olive/b1ba4465-5d1b-4f28-a6cd-a9773673ff75.webp) | Dark Legion | Creature — Hound | 3 | 2/3 | uncommon |
 | [Tomb Moth](print/olive/46bf074e-ef2a-466d-82b8-34e30a4fce28.webp) | Dark Legion | Creature — Moth | 2 | 1/2 | common |
 | [Coin for the Ferryman](print/olive/871c8d46-d414-45c1-bf12-37ff8e1c5775.webp) | Dark Legion | Spell | 3 | — | uncommon |
