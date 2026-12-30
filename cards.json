@@ -2791,5 +2791,29 @@
     "tags": [
       "anime"
     ]
+  },
+  {
+    "guid": "b0170904-b741-4d91-8763-7df0bceee014",
+    "name": "Ahren of the Drifting Isles",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 Human Alchemist",
+    "subType": "Human Alchemist",
+    "subTypes": [
+      "Human",
+      "Alchemist"
+    ],
+    "cost": 3,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "2",
+    "defense": "3",
+    "ruleText": "Indestructible.\nBreach: Put a +1/+1 counter on me.",
+    "flavorText": "He fell off the edge of the world once. He came back taller.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "9cc02f52-dce7-4d3b-91e4-603ce6590474",
+    "treatment": "full-art",
+    "obtainability": "booster"
   }
 ]
