@@ -1,6 +1,6 @@
 # Every card of Olive
 
-145 cards, in faction and type order. The name links the card's printed
+146 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -62,6 +62,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Olive Grove](print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.webp) | Gaian | City | — | wall 5 | uncommon |
 | [The Valley of Echoes](print/olive/ac479e48-4922-4a0d-a8c0-1d7391734600.webp) | Gaian | City | — | wall 7 | uncommon |
 | [Ahren of the Drifting Isles](print/olive/9cc02f52-dce7-4d3b-91e4-603ce6590474.webp) | Gaian | Creature — Human Alchemist | 3 | 2/3 | rare |
+| [Ahren of the Drifting Isles](print/olive/b0170904-b741-4d91-8763-7df0bceee014.webp) | Gaian | Creature — Human Alchemist | 3 | 2/3 | rare |
 | [Beekeeper of Hymettus](print/olive/4a891fe6-f830-4f00-8127-c77a056b4e24.webp) | Gaian | Creature — Human | 2 | 1/2 | uncommon |
 | [Boar of the Black Valley](print/olive/5b2c8658-0212-4327-92d9-b1ee7062a1a3.webp) | Gaian | Creature — Boar | 3 | 2/2 | uncommon |
 | [Centaur Outrider](print/olive/d0fcb065-b13e-4fd4-946b-58c17470e8f7.webp) | Gaian | Creature — Centaur | 2 | 1/2 | common |
