@@ -1,6 +1,6 @@
 # Every card of Olive
 
-146 cards, in faction and type order. The name links the card's printed
+149 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -8,6 +8,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 |---|---|---|---|---|---|
 | [The Festival City](print/olive/00d4772d-7844-4217-8948-8f384178ed1d.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Long Walls](print/olive/7db3a8f8-ee3e-4c09-8300-982df5cab916.webp) | The Empire | City | — | wall 6 | uncommon |
+| [The Long Walls](print/olive/1d84f12a-ea69-4842-8bbb-55ebafcd580a.webp) | The Empire | City | — | wall 6 | uncommon |
 | [Barefoot Philosopher](print/olive/afaca546-adbb-44b8-ad0b-3b7f4d88a748.webp) | The Empire | Creature — Human | 1 | 0/2 | common |
 | [Censer-Bearer](print/olive/0ea3cca6-55c1-4a5b-a327-cdc4b7923ec1.webp) | The Empire | Creature — Human | 2 | 1/3 | uncommon |
 | [Citizen Phalanx](print/olive/518be761-c222-442e-9e25-d34361ef995a.webp) | The Empire | Creature — Soldier | 2 | 1/1 | common |
@@ -33,6 +34,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Heart of Marble](print/olive/08c2721f-32ad-40e3-b7d7-44177202a6e3.webp) | The Empire | Enchantment | 3 | — | uncommon |
 | [The Lead Coin](print/olive/fb50fbc1-9777-4303-b0af-5c2a03702b14.webp) | The Empire | Enchantment | 2 | — | common |
 | [City Without Walls](print/olive/9c1fa8d1-28fc-4abd-b606-173741799202.webp) | Red Banner | City | — | wall 6 | uncommon |
+| [City Without Walls](print/olive/4c295955-1d97-4bed-b66e-25ca53825636.webp) | Red Banner | City | — | wall 6 | uncommon |
 | [The Iron Barracks](print/olive/529c1c0e-8845-4695-972f-39c2b60021b3.webp) | Red Banner | City | — | wall 7 | uncommon |
 | [Bull of the Labyrinth](print/olive/414589b1-becb-46d9-b5be-b6454b592efd.webp) | Red Banner | Creature — Minotaur | 4 | 3/3 | rare |
 | [Dust-Yard Boxer](print/olive/7740c566-9273-40da-a346-65cb733686de.webp) | Red Banner | Creature — Human | 2 | 2/1 | common |
@@ -60,6 +62,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Trembler's Cloak](print/olive/aecea24a-f44e-4b70-8528-a948109b2e7f.webp) | Red Banner | Enchantment | 4 | — | uncommon |
 | [The Winged Standard](print/olive/012e7899-b0e2-4820-8d92-d689b700116c.webp) | Red Banner | Enchantment | 2 | — | uncommon |
 | [The Olive Grove](print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.webp) | Gaian | City | — | wall 5 | uncommon |
+| [The Olive Grove](print/olive/8bdb50ef-3373-44ec-a62f-7da674229421.webp) | Gaian | City | — | wall 5 | uncommon |
 | [The Valley of Echoes](print/olive/ac479e48-4922-4a0d-a8c0-1d7391734600.webp) | Gaian | City | — | wall 7 | uncommon |
 | [Ahren of the Drifting Isles](print/olive/9cc02f52-dce7-4d3b-91e4-603ce6590474.webp) | Gaian | Creature — Human Alchemist | 3 | 2/3 | rare |
 | [Ahren of the Drifting Isles](print/olive/b0170904-b741-4d91-8763-7df0bceee014.webp) | Gaian | Creature — Human Alchemist | 3 | 2/3 | rare |
